@@ -61,7 +61,7 @@
             </intent-filter>
             <meta-data
                 android:name="androidx.wear.tiles.PREVIEW"
-                android:resource="@drawable/ic_launcher_locale" />
+                android:resource="@drawable/tile_preview" />
         </service>
     </application>
 </manifest>
