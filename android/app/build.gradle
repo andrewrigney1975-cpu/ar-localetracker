@@ -50,7 +50,7 @@ dependencies {
     implementation "com.google.android.gms:play-services-wearable:20.0.1"
     testImplementation "junit:junit:$junitVersion"
     // Real org.json for JVM unit tests (Android's is a stub there).
-    testImplementation "org.json:json:20260814"
+    testImplementation "org.json:json:20261213"
     androidTestImplementation "androidx.test.ext:junit:$androidxJunitVersion"
     androidTestImplementation "androidx.test.espresso:espresso-core:$androidxEspressoCoreVersion"
     implementation project(':capacitor-cordova-android-plugins')
