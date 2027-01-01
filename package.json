@@ -23,15 +23,15 @@
     "@capacitor/preferences": "^8.0.1",
     "@capacitor/share": "^8.0.3",
     "@fontsource-variable/google-sans": "^5.3.2",
-    "maplibre-gl": "^6.15.0",
-    "three": "^0.186.1"
+    "maplibre-gl": "^6.23.1",
+    "three": "^0.188.0"
   },
   "devDependencies": {
     "@capacitor/cli": "^8.5.3",
-    "@garmin/fitsdk": "^21.218.0",
-    "fast-xml-parser": "^5.11.2",
-    "vite": "^8.3.5",
-    "vitest": "^5.0.5"
+    "@garmin/fitsdk": "^21.223.0",
+    "fast-xml-parser": "^5.12.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
   },
   "overrides": {
     "xcode": {
